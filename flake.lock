@@ -37,11 +37,11 @@
     "doom-snippets": {
       "flake": false,
       "locked": {
-        "lastModified": 1676839496,
-        "narHash": "sha256-1Ay9zi0u1lycmEeFqIxr0RWH+JvH9BnzgRzkPeWEAYY=",
+        "lastModified": 1796266763,
+        "narHash": "sha256-Fent2cOzpLW6ztjkfvJ+KXavK8vp6QTO0BT+gbekL00=",
         "owner": "doomemacs",
         "repo": "snippets",
-        "rev": "fe4003014ae00b866f117cb193f711fd9d72fd11",
+        "rev": "888f0d309579c038e2e585ed52d1f85ff66a75c7",
         "type": "github"
       },
       "original": {
